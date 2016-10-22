@@ -1,1 +1,7 @@
-Welcome to the github-example wiki!
+# Welcome to the snge-rep-example wiki!
+
+## Introduction
+
+This repo was created:
+* To showcase single repository workflows
+* to show pull requests
